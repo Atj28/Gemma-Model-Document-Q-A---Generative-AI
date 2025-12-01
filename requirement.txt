@@ -1,0 +1,12 @@
+python-dotenv
+streamlit
+pypdf
+PyPDF2
+faiss-cpu
+groq
+
+langchain
+langchain-groq
+langchain-google-genai
+langchain-community
+langchain-classic
